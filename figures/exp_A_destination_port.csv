@@ -1,0 +1,4 @@
+Expérience,Nb variables,F1 macro,Précision macro,Rappel macro,Détection attaques (%),FPR (%),F1 BENIGN,F1 Bot,F1 BruteForce,F1 DDoS,F1 DoS,F1 PortScan,F1 WebAttack
+10 variables (référence),10,0.9509,0.9215,0.9926,99.9506,0.4801,0.9974,0.9061,0.9978,0.9996,0.9989,0.9989,0.7575
+9 variables SANS Destination Port,9,0.9477,0.9166,0.9919,99.9283,0.5402,0.9969,0.8853,0.9973,0.9995,0.9983,0.999,0.7578
+Destination Port SEUL,1,0.5223,0.4658,0.6803,99.8366,15.1742,0.9171,0.4363,0.8693,0.5155,0.0,0.9182,0.0

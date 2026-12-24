@@ -1,0 +1,5 @@
+Modèle,Précision macro,Rappel macro,F1 macro,PR-AUC macro,Détection attaques (%),FPR (%),Fausses alertes,Attaques ratées,Inférence (µs / flux),Débit (flux / s)
+Random Forest,0.9215,0.9926,0.9509,0.9376,99.9506,0.4801,415,42,7.4186,134796.1153
+XGBoost,0.9162,0.9977,0.9488,0.9547,99.98,0.5206,450,17,25.7541,38828.7589
+Arbre de décision,0.9068,0.9921,0.9413,0.9019,99.9377,0.612,529,53,0.335,2984729.4373
+Régression Logistique,0.5643,0.755,0.6086,0.6245,98.1215,21.31,18421,1598,0.462,2164731.8084

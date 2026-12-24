@@ -1,0 +1,5 @@
+Modèle,F1 macro,± F1 (écart-type),Précision macro,Rappel macro,Accuracy,Temps d'entraînement (s / pli)
+XGBoost,0.9885,0.0029,0.9808,0.9967,0.998,34.3018
+Random Forest,0.9865,0.0028,0.9826,0.9906,0.9979,23.0908
+Arbre de décision,0.9839,0.0031,0.9789,0.9892,0.9973,3.2031
+Régression Logistique,0.7205,0.0033,0.7187,0.7498,0.8838,41.8981

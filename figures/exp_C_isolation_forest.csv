@@ -1,0 +1,13 @@
+Jour testé,Méthode,Attaques détectées (%),FPR (%)
+Friday-Afternoon-DDos,Isolation Forest (seuil 1 %),0.001562561037540529,18.881480332868144
+Friday-Afternoon-DDos,Isolation Forest (seuil 5 %),27.782335247470606,21.16090349925053
+Friday-Afternoon-PortScan,Isolation Forest (seuil 1 %),49.66327364260637,1.79835854522047
+Friday-Afternoon-PortScan,Isolation Forest (seuil 5 %),50.76950252820773,4.968619246861925
+Friday-Morning,Isolation Forest (seuil 1 %),27.412731006160165,1.2068542784754952
+Friday-Morning,Isolation Forest (seuil 5 %),27.515400410677618,4.7184460729561115
+Thursday-Morning-WebAttacks,Isolation Forest (seuil 1 %),0.0,0.9321448747724562
+Thursday-Morning-WebAttacks,Isolation Forest (seuil 5 %),84.88100793280448,3.83215115184232
+Tuesday,Isolation Forest (seuil 1 %),0.0,1.0361192623990145
+Tuesday,Isolation Forest (seuil 5 %),0.010936132983377077,6.9581808740595825
+Wednesday-workingHours,Isolation Forest (seuil 1 %),0.3931963088115241,2.505178742322742
+Wednesday-workingHours,Isolation Forest (seuil 5 %),22.517076396854428,6.402258052792886
